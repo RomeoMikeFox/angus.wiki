@@ -1,7 +1,7 @@
 # Holy cow, welcome to the Angus Wiki !
 <Angus logo>
 
-## What is Angus ?
+# What is Angus ?
 
 Angus - *Aurora Navdata Generation Utility Software* - is a small software that generates basic navigation data to be used in sector files of IVAO ATC software - Aurora.
 
@@ -29,8 +29,10 @@ Basic navigation data considered here is :
 
 Angus is not generating this data from scratch. It is far less smart. It simply relies on a trusted worldwide navigation database that YOU provide, and extracts from it the data suitable for the considered airspace.
 
-***
+# Where to start ?
 
-Now that you know all that, let's have a look at the [Getting started](Getting-Started) page, as some prerequisites are needed for the software to work ! 😉
+Whether you read the touching story of Angus or not, it is highly recommended to have a look at the [Getting started](Getting-Started) page, as some prerequisites are needed for the software to work !
 
-***
+Yet, it you think you already got what Angus deserves, then jump to the [Using Angus](Using-Angus) page for detailed how-to-use instructions.
+
+Finally, if you need more details on how it works and what it does, then [How it works ?](How-It-Works) page is your next destination ! 😉
