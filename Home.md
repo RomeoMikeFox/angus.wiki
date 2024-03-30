@@ -1,4 +1,4 @@
-# Holy cow, welcome to the Angus Wiki !
+# 🐄 Holy cow, welcome to the Angus Wiki ! 🐄
 <Angus logo>
 
 # What is Angus ?
