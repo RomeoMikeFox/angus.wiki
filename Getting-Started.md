@@ -7,7 +7,7 @@ But, this technological choice comes with a little drawback... You need to have 
 
 <p align=center><img src="https://www.oracle.com/a/ocom/img/cb71-java-logo.png" height="150px" alt="Java Logo" /></p>
 
-So, to be able to use Angus, you need to have at least Java SE version 8, available [here](https://www.java.com/en/download/).
+So, to be able to use Angus, **you need to have at least Java SE version 8**, available [here](https://www.java.com/en/download/).
 Angus is also compatible with any Java version higher than 8.
 
 # Required input data
