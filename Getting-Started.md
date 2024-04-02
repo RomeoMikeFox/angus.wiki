@@ -63,7 +63,7 @@ An airspace definition consists of multiple parameters, which are : (parameters 
 - **Airports** : list of airports within the defined airspace for which you need all navigation data even if outside the defined airspace
 
 Here is a preview of an airspace.csv file example opened in Microsoft Excel :
-<p align=center><img src="" alt="Example of an airspace csv file in Excel" /></p>
+<p align=center><img src="https://github.com/RomeoMikeFox/angus/assets/12152362/841142fe-327e-469b-87a9-11daf6270fd3" alt="Example of an airspace csv file in Excel" /></p>
 
 In a csv file, each defined airspace must have a **unique** Name and a **unique** DataFileName, or they will be ignored by the software.
 
