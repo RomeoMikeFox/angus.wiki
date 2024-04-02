@@ -99,4 +99,4 @@ Example : `LFXX,LFYY,LFZZ`
 CSV files usually pure text files. However, you can - and we recommend to - use Excel or any similar spreadsheet software to easily write or modify your airspace definition file.
 Just make sure when saving your CSV file that you respect the required format, i.e. the `;` as value separator.
 
-Regarding the coordinates, you can use the [IVAO Shape Builder](https://www.romeomikefox.fr/ivao/shape_builder.html) tool to transform your airspace coordinates to the required format by selecting `Angus CSV` as the output format.
+Regarding the coordinates, you can use the [IVAO Shape Builder](https://www.romeomikefox.fr/ivao/shape_builder.html) tool to transform your airspace coordinates to the required format by selecting `Angus (Airspace CSV)` as the output format.
