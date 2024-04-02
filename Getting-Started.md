@@ -48,6 +48,8 @@ Of course, stock X-Plane 12 navigation data are compatible with Angus, but their
 In order to extract data of interest for your sector file(s), you have to provide Angus with an airspace definition file.  
 This file defines one or more airspace essentially by essentially their geographic lateral limits. It's only through this definition that Angus will be able to filter and extract from the worldwide database the data you need.
 
+An example of airspace definition csv file is provided with Angus.
+
 ### File format
 
 This file must be of `.csv` type, with values separated by semicolon `;`. Its first line will always be ignored as it is reserved for the headers.
@@ -60,15 +62,20 @@ An airspace definition consists of multiple parameters, which are : (parameters 
 - **Buffer** : the buffer, in nautical miles, to consider data out of the airspace defined just above
 - **Airports** : list of airports within the defined airspace for which you need all navigation data even if outside the defined airspace
 
+Here is a preview of an airspace.csv file example opened in Microsoft Excel :
+<p align=center><img src="" alt="Example of an airspace csv file in Excel" /></p>
+
 In a csv file, each defined airspace must have a **unique** Name and a **unique** DataFileName, or they will be ignored by the software.
 
-#### Name syntax
+### Fields syntax
+
+#### Name
 The **Name** parameter can be anything that is readable. Yet, for convenience, use short names, such as `LFBB` or `Réunion & Mayotte`.
 
-#### DataFileName syntax
+#### DataFileName
 The **DataFileName** parameter must be alphanumeric characters, with **no spaces** and **no special characters** such as accents, punctuation signs, etc. This parameter should be set according you Aurora ISC definition.
 
-#### Coordinates syntax
+#### Coordinates
 The list of coordinates must follow a precise syntax. Let's say your airspace is defined by 4 geographical points `lat1, lon1`, `lat2, lon2`,`lat3, lon3`,`lat4, lon4` - where `lat` stands for latitude, and `lon` stands for longitude.
 
 In the coordinates list, each point is separated from the other using a comma `,`. For a given point, latitude and longitude are separated by a colon `:`, with latitude first, then longitude.
@@ -77,12 +84,19 @@ So, for your airspace, the coordinates list must be : `lat1:lon1,lat2:lon2,lat3:
 
 No spaces, no need to add back the first point at the end of the list to close the contour.
 
-#### Buffer syntax
+#### Buffer
 Numbers only. Recommended value for standard "land" airspace, around 75NM. For oceanic or large airspace, one can increase a bit the value, for example 150.
 
 If the parameter is not set, default value of 75NM will be used by the software.
 
-#### Airports syntax
+#### Airports
 The airport list consists of a list of ICAO codes of airports. ICAO codes are separated by a comma `,`. **No spaces** are allowed.
 
 Example : `LFXX,LFYY,LFZZ`
+
+### Tools to produce the csv file
+
+CSV files usually pure text files. However, you can - and we recommend to - use Excel or any similar spreadsheet software to easily write or modify your airspace definition file.
+Just make sure when saving your CSV file that you respect the required format, i.e. the `;` as value separator.
+
+Regarding the coordinates, you can use the [IVAO Shape Builder](https://www.romeomikefox.fr/ivao/shape_builder.html) tool to transform your airspace coordinates to the required format by selecting `Angus CSV` as the output format.
