@@ -1,5 +1,5 @@
 # 🐄 Holy cow, welcome to the Angus Wiki ! 🐄
-<Angus logo>
+<p align="center"><img src="https://github.com/RomeoMikeFox/angus/assets/12152362/8bc92201-9ada-49c0-b287-c682f0db3f6f" alt="Angus banner" /></p>
 
 # What is Angus ?
 
